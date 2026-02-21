@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Freezer Inventory</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="wrap header">
+  <h1>Freezer Inventory</h1>
+</header>
+
+<main class="wrap grid">
+
+  <!-- ADD ITEM CARD -->
+  <section class="card">
+    <h2>Add item</h2>
+
+    <form id="addForm" class="form">
+
+      <div class="row3">
+        <div class="field">
+          <label for="name">Food name</label>
+          <input id="name" type="text" placeholder="e.g. Rice" required>
+        </div>
+
+        <div class="field">
+          <label for="qty">Number</label>
+          <input id="qty" type="number" min="0" step="1" placeholder="e.g. 3" required>
+        </div>
+
+        <div class="field">
+          <label for="unit">Unit (optional)</label>
+          <input id="unit" type="text" placeholder="e.g. packs, bag">
+        </div>
+
+        <div class="field addBtnField">
+          <button type="submit" class="primary">Add</button>
+        </div>
+      </div>
+
+    </form>
+
+    <div class="row2">
+      <div class="field">
+        <label for="search">Search</label>
+        <input id="search" type="search" placeholder="Type to filter...">
+      </div>
+
+      <div class="field">
+        <label for="sortBy">Sort</label>
+        <select id="sortBy">
+          <option value="nameAsc">Name (A–Z)</option>
+          <option value="qtyDesc">Number (High → Low)</option>
+          <option value="qtyAsc">Number (Low → High)</option>
+        </select>
+      </div>
+
+      <div class="field clearBtnField">
+        <button id="clearAll" type="button" class="danger">Clear all</button>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ITEMS LIST -->
+  <section class="card">
+    <ul id="list" class="list"></ul>
+
+    <div id="empty" class="empty">
+      No items yet.
+    </div>
+  </section>
+
+</main>
+
+<footer class="wrap footer">
+  <p>Made by <strong>Kayode The Great Louis</strong></p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
